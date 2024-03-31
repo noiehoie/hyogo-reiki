@@ -6,13 +6,13 @@ title_kana: null
 abbrev: null
 law_type: "Regulation"
 category: null
-revision_id: "414-hosp-reg-008_20230331_505-hosp-reg-004"
+revision_id: "414-hosp-reg-008_20240401_505-hosp-reg-004"
 amendment:
   law_id: "505-hosp-reg-004"
   law_num: "令和5年3月31日病院局管理規程第4号"
   title: "病院局決裁規程等の一部を改正する管理規程"
   promulgated: 2023-03-31
-  enforced: 2023-03-31
+  enforced: 2024-04-01
 source: "https://web.pref.hyogo.lg.jp/kk32/houki.html"
 ---
 
