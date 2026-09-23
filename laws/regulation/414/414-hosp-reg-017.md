@@ -6,13 +6,13 @@ title_kana: null
 abbrev: null
 law_type: "Regulation"
 category: null
-revision_id: "414-hosp-reg-017_20260331_508-hosp-reg-003"
+revision_id: "414-hosp-reg-017_20260924_508-hosp-reg-003"
 amendment:
   law_id: "508-hosp-reg-003"
   law_num: "令和8年3月31日病院局管理規程第3号"
   title: "病院局会計規程の一部を改正する管理規程"
   promulgated: 2026-03-31
-  enforced: 2026-03-31
+  enforced: 2026-09-24
 source: "https://web.pref.hyogo.lg.jp/kk32/houki.html"
 ---
 
