@@ -6,13 +6,13 @@ title_kana: null
 abbrev: null
 law_type: "Notice"
 category: null
-revision_id: "508-elec-ntc-064_20260929_000000000000000"
+revision_id: "508-elec-ntc-064_20261016_508-elec-ntc-074"
 amendment:
-  law_id: null
-  law_num: null
-  title: null
-  promulgated: 2026-09-29
-  enforced: 2026-09-29
+  law_id: "508-elec-ntc-074"
+  law_num: "令和8年10月16日選挙管理委員会告示第74号"
+  title: "地方自治法の規定による選挙権を有する者の総数の3分の1の数"
+  promulgated: 2026-10-16
+  enforced: 2026-10-16
 source: "https://web.pref.hyogo.lg.jp/kk32/houki.html"
 ---
 
@@ -123,7 +123,7 @@ source: "https://web.pref.hyogo.lg.jp/kk32/houki.html"
 </tr>
 <tr>
 <td>高砂市</td>
-<td>23,941</td>
+<td>23,913</td>
 </tr>
 <tr>
 <td>川西市及び川辺郡</td>
