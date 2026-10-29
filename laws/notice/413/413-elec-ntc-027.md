@@ -6,13 +6,13 @@ title_kana: null
 abbrev: null
 law_type: "Notice"
 category: null
-revision_id: "413-elec-ntc-027_20260728_508-elec-ntc-056"
+revision_id: "413-elec-ntc-027_20261030_508-elec-ntc-077"
 amendment:
-  law_id: "508-elec-ntc-056"
-  law_num: "令和8年7月28日選挙管理委員会告示第56号"
+  law_id: "508-elec-ntc-077"
+  law_num: "令和8年10月30日選挙管理委員会告示第77号"
   title: "平成13年兵庫県選挙管理委員会告示第27号（不在者投票のできる施設の指定）の一部改正"
-  promulgated: 2026-07-28
-  enforced: 2026-07-28
+  promulgated: 2026-10-30
+  enforced: 2026-10-30
 source: "https://web.pref.hyogo.lg.jp/kk32/houki.html"
 ---
 
@@ -1304,7 +1304,7 @@ source: "https://web.pref.hyogo.lg.jp/kk32/houki.html"
 <td>同　市大久保町八木743―33</td>
 </tr>
 <tr>
-<td rowspan="26">西宮市</td>
+<td rowspan="27">西宮市</td>
 <td>医療法人社団　西宮回生病院</td>
 <td>西宮市大浜町１―４</td>
 </tr>
@@ -1432,6 +1432,11 @@ source: "https://web.pref.hyogo.lg.jp/kk32/houki.html"
 <td></td>
 <td>医療法人　信和会　めいわリハビリテーション病院</td>
 <td>同　市甲子園九番町15―22</td>
+</tr>
+<tr>
+<td></td>
+<td>兵庫県立西宮総合医療センター</td>
+<td>同　市津門大塚町11番62号</td>
 </tr>
 <tr>
 <td rowspan="4">洲本市</td>
@@ -2394,7 +2399,7 @@ source: "https://web.pref.hyogo.lg.jp/kk32/houki.html"
 <td>施設の所在地</td>
 </tr>
 <tr>
-<td rowspan="227">神戸市</td>
+<td rowspan="229">神戸市</td>
 <td>社会福祉法人　神戸老人ホーム住吉苑</td>
 <td>神戸市東灘区住吉本町３丁目７―41</td>
 </tr>
@@ -3185,6 +3190,16 @@ source: "https://web.pref.hyogo.lg.jp/kk32/houki.html"
 </tr>
 <tr>
 <td></td>
+<td>神港園サニープラザ妙法寺（地域密着型介護老人福祉施設）</td>
+<td>同　市須磨区妙法寺字ぬめり石１番４</td>
+</tr>
+<tr>
+<td></td>
+<td>神港園サニープラザ妙法寺（サービス付き高齢者向け住宅）</td>
+<td>同　市須磨区妙法寺字ぬめり石１番４</td>
+</tr>
+<tr>
+<td></td>
 <td>特別養護老人ホーム　本多聞ケアホーム</td>
 <td>同　市垂水区本多聞７丁目２―２</td>
 </tr>
@@ -3849,7 +3864,7 @@ source: "https://web.pref.hyogo.lg.jp/kk32/houki.html"
 <td>同　市飾磨区阿成植木960</td>
 </tr>
 <tr>
-<td rowspan="42">尼崎市</td>
+<td rowspan="43">尼崎市</td>
 <td>特別養護老人ホーム　喜楽苑</td>
 <td>尼崎市長洲西通２丁目８―３</td>
 </tr>
@@ -4057,6 +4072,11 @@ source: "https://web.pref.hyogo.lg.jp/kk32/houki.html"
 <td></td>
 <td>社会福祉法人あかね　サービス付き高齢者向け住宅　ヴィラ　ベルセゾン</td>
 <td>同　市宮内町１丁目23―１</td>
+</tr>
+<tr>
+<td></td>
+<td>尼崎特別養護老人ホーム　ラガール</td>
+<td>同　市大庄西町４丁目４番１号</td>
 </tr>
 <tr>
 <td rowspan="25">明石市</td>
